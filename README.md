@@ -1,4 +1,4 @@
-# Pi LoRa Handheld: Meshtastic + MeshCore
+# Dual Boot LoRa: MeshCore + Meshtastic on Raspberry Pi Zero 2 W
 
 A Raspberry Pi Zero 2 W with a 3.5" touch LCD and one Ra-02 LoRa radio. A touch menu chooses
 which network uses the radio. No phone needed.
@@ -55,8 +55,8 @@ Set the hostname, user, Wi-Fi and SSH. Do **not** run the LCD maker's `LCD35-sho
 
 ```bash
 sudo apt update && sudo apt install -y git
-git clone https://github.com/iabdullahkhanniazi/pi-lora-handheld.git
-cd pi-lora-handheld
+git clone https://github.com/iabdullahkhanniazi/dual-boot-lora-meshcore-meshtastic-raspi-zero-2w.git
+cd dual-boot-lora-meshcore-meshtastic-raspi-zero-2w
 ```
 
 If the repository is private, GitHub asks you to sign in with a token. You can also copy the folder over with `scp`.
@@ -71,7 +71,7 @@ sudo reboot
 After the reboot, check the radio wiring. This only reads the chip ID and does not transmit:
 
 ```bash
-cd ~/pi-lora-handheld
+cd ~/dual-boot-lora-meshcore-meshtastic-raspi-zero-2w
 sudo apt install -y python3-spidev python3-gpiozero python3-lgpio
 python3 setup/test-lora.py        # 0x12 means the Ra-02 is working
 ```

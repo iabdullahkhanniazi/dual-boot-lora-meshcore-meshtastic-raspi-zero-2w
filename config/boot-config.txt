@@ -1,5 +1,5 @@
 
-# --- pi-lora-handheld ---
+# --- dual-boot-lora-meshcore-meshtastic-raspi-zero-2w ---
 [all]
 dtparam=spi=on
 # Ra-02 bus. Meshtastic/MeshCore drive the real CS (GPIO 16), so the kernel gets unused GPIO 12.
