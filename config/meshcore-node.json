@@ -1,0 +1,7 @@
+{
+  "name": "AK MeshCore",
+  "bind": "0.0.0.0",
+  "port": 5000,
+  "pins": {"bus_id": 1, "cs_id": 0, "cs_pin": 16, "reset_pin": 26, "irq_pin": 13},
+  "radio": {"frequency": 433650000, "bandwidth": 250000, "spreading_factor": 11, "coding_rate": 5, "tx_power": 10}
+}

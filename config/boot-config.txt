@@ -1,0 +1,8 @@
+
+# --- pi-lora-handheld ---
+[all]
+dtparam=spi=on
+# Ra-02 bus. Meshtastic/MeshCore drive the real CS (GPIO 16), so the kernel gets unused GPIO 12.
+dtoverlay=spi1-1cs,cs0_pin=12
+# LCD/touch bus. Touch CS (GPIO 7) is driven by the program, so the kernel gets unused GPIO 6.
+dtoverlay=spi0-2cs,cs1_pin=6

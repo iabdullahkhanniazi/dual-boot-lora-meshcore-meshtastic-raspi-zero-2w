@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.zip
+*.tgz
+*.img
+*.img.gz
+# never commit node keys or messages
+*.key
+state.json
+messages.db*
+uiconfig.proto

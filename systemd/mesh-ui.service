@@ -1,0 +1,15 @@
+[Unit]
+Description=Meshtastic / MeshCore touch menu
+After=meshtasticd.service
+Conflicts=meshtasticd.service
+OnFailure=meshtasticd.service
+
+[Service]
+ExecStart=/usr/bin/python3 -u /opt/meshboot/mesh_ui.py
+RuntimeDirectory=mesh-ui
+WorkingDirectory=/run/mesh-ui
+Environment=LG_WD=/run/mesh-ui
+TimeoutStopSec=10
+
+[Install]
+WantedBy=multi-user.target

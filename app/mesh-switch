@@ -1,0 +1,15 @@
+#!/bin/bash
+# Choose which network uses the Ra-02. The choice is kept after a reboot.
+case "$1" in
+  meshtastic|meshcore|menu) ;;
+  status) for u in meshtasticd meshcore-node mesh-ui; do printf '%-14s %s\n' "$u" "$(systemctl is-active $u)"; done
+          echo "last used      $(cat /var/lib/mesh-ui/last 2>/dev/null || echo meshtastic)"; exit 0 ;;
+  *) echo "Usage: sudo mesh-switch meshtastic | meshcore | menu | status"; exit 1 ;;
+esac
+[ "$(id -u)" = 0 ] || { echo "Run it with sudo"; exit 1; }
+rm -f /run/mesh-ui-next
+[ "$1" = menu ] || echo "$1" > /run/mesh-ui-next
+systemctl stop mesh-ui meshcore-node meshtasticd
+systemctl reset-failed mesh-ui meshcore-node meshtasticd 2>/dev/null
+systemctl start mesh-ui
+echo "Switching to: $1"

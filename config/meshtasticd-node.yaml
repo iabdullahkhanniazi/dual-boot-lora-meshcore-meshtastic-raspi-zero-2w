@@ -1,0 +1,25 @@
+# /etc/meshtasticd/config.d/node.yaml
+# Ra-02 (SX1278) on SPI1, 3.5" ILI9486 LCD and XPT2046 touch on SPI0.
+# setup/3-calibrate-touch.py adds "Rotate: 2" to Touchscreen.
+Lora:
+  Module: RF95          # Meshtastic's driver for the SX127x family
+  CS: 16
+  IRQ: 13               # DIO0
+  Reset: 26
+  spidev: spidev1.0
+Display:
+  Panel: ILI9486
+  spidev: spidev0.0
+  BusFrequency: 16000000
+  DC: 24
+  Reset: 25
+  Width: 320
+  Height: 480
+  OffsetRotate: 2
+Touchscreen:
+  Module: XPT2046
+  spidev: spidev0.1
+  CS: 7                 # driven by Meshtastic; the kernel's CS1 is moved to GPIO 6
+  IRQ: 17
+General:
+  MACAddressSource: wlan0
