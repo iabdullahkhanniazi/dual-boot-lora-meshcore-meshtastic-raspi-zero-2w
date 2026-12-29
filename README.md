@@ -15,6 +15,26 @@ which network uses the radio. No phone needed.
 transmitted. Receiving over the air has **not** been tested yet, because that needs a second 433 MHz node.
 MeshCore messaging was tested between two simulated nodes.
 
+## On the real device
+
+Private details (Wi-Fi name, address, node name, channel code and location) are blurred.
+
+**Start menu and MeshCore**
+
+<table>
+<tr><td align="center"><img src="docs/images/screens/08-start-menu.jpg" width="180" alt="Start menu"><br>Start menu</td><td align="center"><img src="docs/images/screens/09-meshcore-home.jpg" width="180" alt="Home"><br>Home</td><td align="center"><img src="docs/images/screens/10-meshcore-contacts.jpg" width="180" alt="Contacts"><br>Contacts</td><td align="center"><img src="docs/images/screens/11-meshcore-channels.jpg" width="180" alt="Channels"><br>Channels</td></tr>
+<tr><td align="center"><img src="docs/images/screens/12-meshcore-chats.jpg" width="180" alt="Chats"><br>Chats</td><td align="center"><img src="docs/images/screens/13-meshcore-map.jpg" width="180" alt="Map"><br>Map</td><td align="center"><img src="docs/images/screens/14-meshcore-settings.jpg" width="180" alt="Settings"><br>Settings</td></tr>
+</table>
+
+**Meshtastic**
+
+<table>
+<tr><td align="center"><img src="docs/images/screens/01-meshtastic-start.jpg" width="180" alt="Start"><br>Start</td><td align="center"><img src="docs/images/screens/02-meshtastic-home.jpg" width="180" alt="Home"><br>Home</td><td align="center"><img src="docs/images/screens/03-meshtastic-nodes.jpg" width="180" alt="Nodes"><br>Nodes</td><td align="center"><img src="docs/images/screens/04-meshtastic-chats.jpg" width="180" alt="Chats"><br>Chats</td></tr>
+<tr><td align="center"><img src="docs/images/screens/05-meshtastic-map.jpg" width="180" alt="Map"><br>Map</td><td align="center"><img src="docs/images/screens/06-meshtastic-settings.jpg" width="180" alt="Settings"><br>Settings</td><td align="center"><img src="docs/images/screens/07-meshtastic-reboot-option.jpg" width="180" alt="Reboot option"><br>Reboot option</td></tr>
+</table>
+
+The region and preset in these photos (`MY_433`, Long Moderate) are just the settings in use that day. Choose your own in step 6.
+
 ## Parts
 
 - Raspberry Pi Zero 2 W and a microSD card
